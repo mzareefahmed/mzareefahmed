@@ -1,4 +1,5 @@
 Muhammad Zareef Ahmed
+[Download My CV (PDF)](./Muhammad_Zareef_Ahmed_New_Zealand_CV.pdf)
 IT SUPPORT | NETWORK & SYSTEMS ADMINISTRATION | IT INFRASTRUCTURE
 +92 334 588 7920 • rosech.khan@gmail.com
 Rawalpindi / Islamabad, Pakistan • LinkedIn: https://www.linkedin.com/in/muhammad-zareef-ahmed-3410715a/
